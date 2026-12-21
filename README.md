@@ -88,6 +88,7 @@
 - **领域：** AI 对话平台 / 多模型聚合
 - **核心功能：** 增强版 ChatGPT 克隆，支持 Agents、MCP、DeepSeek、Anthropic、多用户账号管理、文件上传、插件系统
 - **创业 / 落地价值：** 功能远超官方 ChatGPT，可作为企业内部 AI 工作台或面向 C 端用户的 AI 订阅服务基础
+- **[ReMynd](https://remyndai.com)** - macOS 桌面应用，为你和你的 AI Agent 提供本地照相记忆。捕获当前窗口并在 Mac 本地进行语音转录，默认保存在你的电脑上。
 
 ---
 
